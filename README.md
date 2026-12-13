@@ -61,4 +61,3 @@ Val многократно использовалась для выбора че
 - scikit-learn, настройка порога: https://scikit-learn.org/stable/modules/classification_threshold.html
 - RECONSIDER (NAACL 2021), общий принцип переранжирования: https://aclanthology.org/2021.naacl-main.100/
 
-Реализация фильтра собственная и не воспроизводит архитектуру RECONSIDER.
